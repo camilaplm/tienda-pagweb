@@ -4,7 +4,7 @@ function calcularTotalPedido($precioUnitario, $cantidad, $stockDisponible) {
     if ($cantidad > $stockDisponible) {
         return "Error: Stock insuficiente para procesar el pedido.";
     }
-    $total = $precioUnitario + $cantidad;
+    $total = $precioUnitario * $cantidad;
     return $total;
 }
 ?>
